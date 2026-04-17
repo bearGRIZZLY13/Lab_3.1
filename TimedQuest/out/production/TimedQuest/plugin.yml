@@ -1,0 +1,14 @@
+name: TimedQuest
+version: 1.0
+main: com.bearGRIZZLY_13.timedquest.Main
+api-version: 1.13
+
+commands:
+  quest:
+    description: Главная команда для управления квестом
+    usage: /quest - показать помощь
+
+permissions:
+  timedquest.admin:
+    description: Права администратора
+    default: op
